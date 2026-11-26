@@ -1,0 +1,10 @@
+/target/
+.idea/
+*.iml
+/data/*
+!/data/.gitkeep
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.log
