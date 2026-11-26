@@ -33,8 +33,10 @@
 
 Для запуска приложения сначала клонируйте репозиторий и перейдите в директорию проекта:
 
+```bash
 git clone https://github.com/am-i-right/url_shortener_service.git
 cd url_shortener_service
+```
 
 Выполните из каталога проекта.
 
